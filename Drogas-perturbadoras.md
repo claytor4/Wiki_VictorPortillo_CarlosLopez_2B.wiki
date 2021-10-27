@@ -20,7 +20,7 @@ CLASIFICACIÓN DE LAS DROGAS SEGÚN SUS EFECTOS EN EL SISTEMA NERVIOSO:
 
 * PERTURBADORAS
     * Alucinógenos: LSD, Mescalina y Peyote
-    * Derivados del cannabis: Hachís y Marihuana
+    * [Derivados del cannabis](Derivados del cannabis): Hachís y Marihuana
     * Drogas de síntesis: Extásis, EVA y MDA
 
 
