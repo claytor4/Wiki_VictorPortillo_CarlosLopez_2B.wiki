@@ -19,7 +19,7 @@ CLASIFICACIÓN DE LAS DROGAS SEGÚN SUS EFECTOS EN EL SISTEMA NERVIOSO:
     * Estimulantes mayores: Anfetaminas y Cocaína
     * Estimulantes menores: Nicotina y Cafeína
 
-* PERTURBADORAS
+* ***PERTURBADORAS***
     * [Alucinógenos](Alucinógenas): LSD, Mescalina y Peyote
     * [Derivados del cannabis](Cannabis): Hachís y Marihuana
     * Drogas de síntesis: Extásis, EVA y MDA
