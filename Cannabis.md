@@ -29,7 +29,7 @@ El THC del hachís , activa mas al consumidor evitando así que se quede en term
 
 ![Planta de Cannabís](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Cannabis_Plant.jpg/220px-Cannabis_Plant.jpg)
 
-El **Cannabis** 
+El **Cannabis** , es un tipo de Droga **depresora** que altera el sistema nervioso directamente a partir de la molecula del THC o ***tetrahidrocannabinol***
 
 
   
