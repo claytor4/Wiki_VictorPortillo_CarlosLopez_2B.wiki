@@ -16,7 +16,7 @@ Welcome to the Wiki_VictorPortillo_CarlosLopez_2B wiki!
   El Hachís, alias **Choco** es una sustancia obtenida a partir de el polen o resina del cannabis, este producto se creó en marruecos a partir de la decada 
   de 1960 , donde se comercializó de forma internacional y  acto seguido de manera mundial.
 
-  Actualmente Marruecos es el mayor exportador de Hachís del mundo dejando atrás a grandes potencias  como( **India** , **Afganistán**,**Libano** y **Nepal**)
+  Actualmente Marruecos es el mayor exportador de Hachís del mundo dejando atrás a grandes potencias  como( **India** , **Afganistán**,**Líbano** y **Nepal**)
 
 **Efectos**
 
@@ -29,7 +29,13 @@ El THC del hachís , activa mas al consumidor evitando así que se quede en term
 
 ![Planta de Cannabís](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Cannabis_Plant.jpg/220px-Cannabis_Plant.jpg)
 
-El **Cannabis** , es un tipo de Droga **depresora** que altera el sistema nervioso directamente a partir de la molecula del THC o ***tetrahidrocannabinol***
+El **Cannabis** , es un tipo de Droga **depresora** que altera el sistema nervioso directamente a partir de la molécula del THC o ***tetrahidrocannabinol***
+
+> ![Partícula de THC](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Tetrahydrocannabinol.svg/1200px-Tetrahydrocannabinol.svg.png)
+
+- **Tipos de Cannabis**
+
+- ![Cannabis Indica y Sativa](https://matillaplant.com/blog-marihuana/wp-content/uploads/2020/01/sativa-indica.jpg)
 
 
   
