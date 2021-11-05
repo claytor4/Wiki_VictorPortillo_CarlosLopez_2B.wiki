@@ -5,3 +5,4 @@ Las drogas alucinógenas se definen como sustancias psicoactivas que influyen en
 |Nombre|Imagen|
 |------|-----|
 |LSD|![](https://definicionyque.es/wp-content/uploads/2018/04/LSD_.jpg)|
+|Mescalina|![](https://definicionyque.es/wp-content/uploads/2018/04/LSD_.jpg)|
